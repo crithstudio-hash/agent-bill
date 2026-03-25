@@ -1,5 +1,11 @@
 # agent-bill
 
+[![PyPI](https://img.shields.io/pypi/v/agent-bill)](https://pypi.org/project/agent-bill/)
+[![Python](https://img.shields.io/pypi/pyversions/agent-bill)](https://pypi.org/project/agent-bill/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-42%20passing-brightgreen)]()
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-orange)]()
+
 See exactly what your agent run costs. One function. Zero deps.
 
 `agent-bill` tracks LLM token costs across any multi-model agent run and produces an itemized receipt — per-call breakdown, model percentages, and optional budget warnings.
@@ -110,6 +116,19 @@ python -m agent_bill prices   # List all bundled model prices
 
 - Python 3.11+
 - Zero runtime dependencies
+
+## Part of the Agent Toolkit
+
+agent-bill is part of a suite of zero-dependency Python tools for the AI agent era:
+
+| Tool | What it does |
+|------|-------------|
+| **[ghostlines](https://github.com/crithstudio-hash/ghostlines)** | Find code your team merged but never understood |
+| **[agent-circuit](https://github.com/crithstudio-hash/agent-circuit)** | Circuit breaker for agent tool calls |
+| **[agent-guard](https://github.com/crithstudio-hash/agent-guard)** | Block prompt injection and path traversal at the tool boundary |
+| **[crowdllm](https://github.com/crithstudio-hash/crowdllm)** | Multi-model voting for better answers |
+| **[vcr-llm](https://github.com/crithstudio-hash/vcr-llm)** | Record and replay LLM conversations for testing |
+| **[singleflight-agents](https://github.com/crithstudio-hash/singleflight-agents)** | Deduplicate parallel agent tool calls |
 
 ## License
 
